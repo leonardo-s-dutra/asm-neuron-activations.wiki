@@ -12,6 +12,8 @@ $$\sigma (x) = \frac{1}{1+e^{-x}}$$
 
 * **Location**: `src/logistic.asm`
 
+* **Test**: `src/tests/test-logistic.asm`
+
 * **Input**: Floating-point number stored in `xmm0` register
 
 * **Output**: Floating-point number stored in `xmm0` register
@@ -28,6 +30,8 @@ $$\sigma (x) = \frac{e^{2x} - 1}{e^{2x} + 1}$$
 
 * **Location**: `src/tanh.asm`
 
+* **Test**: `src/tests/test-tanh.asm`
+
 * **Input**: Floating-point number stored in `xmm0` register
 
 * **Output**: Floating-point number stored in `xmm0` register
@@ -43,6 +47,8 @@ $$\sigma (x) = max(0,x)$$
 ## 3.2 Implementation
 
 * **Location**: `src/relu.asm`
+
+* **Test**: `src/tests/test-relu.asm`
 
 * **Input**: Floating-point number stored in `xmm0` register
 
